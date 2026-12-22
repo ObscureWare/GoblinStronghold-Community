@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "profiles": [
+    {
+      "id": "crystal-beetles:beetle",
+      "attributes": {
+        "strength": {
+          "minimum": 2,
+          "maximum": 4
+        },
+        "dexterity": {
+          "minimum": 5,
+          "maximum": 8
+        },
+        "intelligence": {
+          "minimum": 1,
+          "maximum": 2
+        },
+        "endurance": {
+          "minimum": 3,
+          "maximum": 5
+        },
+        "mind": {
+          "minimum": 1,
+          "maximum": 3
+        },
+        "sociability": {
+          "minimum": 4,
+          "maximum": 7
+        }
+      },
+      "resources": {
+        "health": {
+          "capacityPerPoint": 100,
+          "regenerationPerPointPerHour": 5
+        },
+        "stamina": {
+          "capacityPerPoint": 100,
+          "regenerationPerPointPerHour": 5
+        },
+        "mana": {
+          "capacityPerPoint": 100,
+          "regenerationPerPointPerHour": 5
+        }
+      },
+      "usesSkills": false,
+      "simpleSkillVisibilityOffset": 1,
+      "preferenceNoise": 1
+    }
+  ],
+  "skills": []
+}

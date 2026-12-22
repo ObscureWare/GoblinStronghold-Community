@@ -2,7 +2,7 @@
 
 Community hub for Goblin Stronghold: editor releases, maps, mods, documentation and bug reports.
 
-**Local scaffold — no public release is available from this repository yet.**
+Start with [Crystal Beetles](mods/crystal-beetles/README.md), a complete example with source, artwork, translations and an independent build. See the [programmer guide](docs/modding/README.md).
 English and Polish reports are welcome. Zgłoszenia po polsku są mile widziane.
 
 - Download published tools and official packs from the repository's **Releases** tab. Choose the named release asset, not GitHub's source-code archive.
@@ -20,10 +20,15 @@ catalog/maps/            Published map listings
 catalog/mods/            Published mod listings, including future map collections
 catalog/assets/          Published asset-pack listings
 examples/                Unpublished catalog entry examples
+mods/                    Maintained open-source mod projects
+libraries/               Reusable code for the mod VM
+templates/               Starter project generator
+sdk/                     Package builder
+tools/                   Standalone developer tools
 docs/                    Catalog, release and moderation procedures
 ```
 
-Archives belong in Releases or the author's release hosting, not Git history. The catalog is currently documentation; it is not an in-game downloader or an implemented mod manifest format.
+Keep archives in Releases, outside Git history. The desktop manager reads [public release assets](catalog/mods/README.md) directly. Catalog listings document ownership and compatibility. A source tree alone does not appear in the manager.
 
 Maintainers: see [initial setup](docs/SETUP.md), [editor publishing](docs/PUBLISHING_EDITOR.md), [triage](docs/TRIAGE.md) and [licensing](LICENSES.md).
 

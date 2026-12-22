@@ -1,6 +1,9 @@
 # Release archives and build products are uploaded separately.
 *.zip
 *.gmap
+*.gobmod
+*.gobpack
+*.goblang
 *.tut
 *.tut.loc
 *.exe

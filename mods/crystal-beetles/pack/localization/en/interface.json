@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "section": "interface",
+  "subsections": {
+    "animal-kinds": {
+      "crystal-beetles:beetle": "Crystal beetle"
+    },
+    "equipment-ids": {
+      "crystal-beetles:nacre-helmet": "Nacre-inlaid copper helmet"
+    },
+    "production-authoring": {
+      "crystal-beetles:press-nacre": "Press beetle nacre",
+      "crystal-beetles:inlay-helmet": "Inlay a copper helmet with beetle nacre"
+    },
+    "habitat-inspection": {
+      "crystal-beetles:beetle-nest": "Crystal beetle nest",
+      "crystal-beetles:beetle-old-nest": "Abandoned silk cradle",
+      "crystal-beetles:beetle-trail": "Silk trail"
+    },
+    "habitat-inspection-hints": {
+      "crystal-beetles:beetle-old-nest": "Dry silk and split eggshells.",
+      "crystal-beetles:beetle-trail": "Fine threads glint between the stones."
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "section": "recipes",
+  "subsections": {
+    "names": {
+      "crystal-beetles:press-nacre": "Press beetle nacre",
+      "crystal-beetles:inlay-helmet": "Inlay a copper helmet with beetle nacre"
+    }
+  }
+}

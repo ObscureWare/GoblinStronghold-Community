@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "species": [
+    {
+      "id": "crystal-beetles:beetle",
+      "lifeCycle": {
+        "hungerHoursPerPoint": 4,
+        "digestRestHours": 0,
+        "restMetabolismDivisor": 1,
+        "maturityDays": 4,
+        "breedingIntervalDays": 10,
+        "litterSize": 1,
+        "minimumPopulationCapacity": 4,
+        "mapCellsPerAnimal": 600,
+        "hungerPerOffspring": 2
+      },
+      "diet": {
+        "sourceId": "core:cave-surface-cover",
+        "nutrition": 6,
+        "workTicks": 20,
+        "searchBudget": 64,
+        "byproductEveryMeals": 3,
+        "byproducts": [
+          {
+            "resource": "Materials",
+            "materialId": "crystal-beetles:shell",
+            "quantity": 1
+          }
+        ]
+      },
+      "vitals": {
+        "maximumHealth": 260,
+        "maximumFatigue": 28,
+        "movementFatigue": 1,
+        "restRecovery": 3
+      },
+      "habitat": {
+        "kind": "Cave",
+        "minimumDepthBelowSurface": 1
+      },
+      "behavior": {
+        "modelId": "core:passive-prey",
+        "disposition": "Passive",
+        "aggression": 0,
+        "detectionRadius": 4,
+        "forageHungerThreshold": 6,
+        "starvationHungerThreshold": 24,
+        "roamingInterval": 1,
+        "enemies": [
+          {
+            "kind": "EntityType",
+            "id": "core:humanoid"
+          }
+        ]
+      },
+      "spawn": {
+        "mode": "InitialEachDepth",
+        "order": 131,
+        "minimumDepth": 1,
+        "maximumDepth": 8,
+        "minimumPopulation": 3,
+        "mapCellsPerAnimal": 2600,
+        "scalePopulationWithDepth": false,
+        "introduceToExistingWorlds": true
+      },
+      "ecology": {
+        "maturitySeasonCount": 1,
+        "maximumAgeYears": 3,
+        "breedingIntervalDays": 10,
+        "mateSearchRadius": 7,
+        "minimumPopulationCapacity": 5,
+        "mapCellsPerAnimal": 900
+      },
+      "attack": {
+        "baseDamage": 4,
+        "effectId": "core:bite",
+        "damagePerDepth": 0
+      },
+      "harvest": {
+        "rawMeat": 1,
+        "hide": 0,
+        "bone": 0,
+        "foragingExperience": 12,
+        "hunterMeleeDamage": 80,
+        "byproducts": [
+          {
+            "resource": "Materials",
+            "materialId": "crystal-beetles:shell",
+            "quantity": 2
+          }
+        ]
+      },
+      "debugVisionRadius": 3,
+      "visual": {
+        "palette": {
+          "body": "#177A8B",
+          "accent": "#68F5DB",
+          "eye": "#FFD480",
+          "threat": "#FC884E"
+        },
+        "rendererId": "core:pack-atlas",
+        "atlasId": "crystal-beetles:actors",
+        "spriteId": "crystal-beetles:beetle"
+      },
+      "nesting": {
+        "id": "crystal-beetles:beetle",
+        "enabled": true,
+        "seasons": [
+          "Spring",
+          "Summer",
+          "Autumn",
+          "Winter"
+        ],
+        "eggsPerClutch": 2,
+        "maximumClutchesPerYear": 2,
+        "incubationDays": 4,
+        "minimumDaysBetweenClutches": 10,
+        "abandonedNestLifetimeDays": 6,
+        "minimumNestSpacing": 5,
+        "collectionWorkTicks": 14,
+        "eggMaterialId": "crystal-beetles:egg",
+        "growthMaterialId": "crystal-beetles:silk",
+        "growthQuantity": 1,
+        "growthIntervalDays": 3,
+        "maximumGrowthBatches": 3,
+        "territoryRadius": 6,
+        "initialFertileClutch": true,
+        "layout": {
+          "radius": 7,
+          "chamberExits": 2,
+          "growthRadius": 3,
+          "growthPatches": 2,
+          "patchQuantity": 1,
+          "trailLength": 5,
+          "remnantDistance": 4,
+          "remnantChancePercent": 40,
+          "remnantQuantity": 1,
+          "seedClutch": true,
+          "populateExistingWorlds": true
+        }
+      }
+    }
+  ]
+}

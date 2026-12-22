@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "kind": "mod",
+  "id": "community:crystal-beetles",
+  "version": "0.1.0",
+  "titles": {
+    "en": "Crystal Beetles",
+    "pl": "Kryształowe żuki"
+  },
+  "descriptions": {
+    "en": "Gather silk and shed shells in shallow caves. Inlay a copper helmet with beetle nacre.",
+    "pl": "Zbieraj jedwab i fragmenty pancerzyków w płytkich jaskiniach. Inkrustuj miedziany hełm żuczą masą perłową."
+  },
+  "author": "Goblin Stronghold Community",
+  "sourceUrl": "https://github.com/ObscureWare/GoblinStronghold-Community/tree/crystal-beetles-v0.1.0/mods/crystal-beetles",
+  "license": {
+    "id": "MIT AND CC-BY-4.0",
+    "url": "https://github.com/ObscureWare/GoblinStronghold-Community/blob/crystal-beetles-v0.1.0/mods/crystal-beetles/pack/LICENSE.txt"
+  },
+  "compatibility": {
+    "testedGameVersions": [
+      "0.5.359-dev"
+    ]
+  },
+  "dependencies": [],
+  "download": {
+    "url": "https://github.com/ObscureWare/GoblinStronghold-Community/releases/download/crystal-beetles-v0.1.0/crystal-beetles-0.1.0.gobmod",
+    "fileName": "crystal-beetles-0.1.0.gobmod",
+    "sizeBytes": 15933,
+    "sha256": "d6c452e9759bf3bf1d74cc0e5b0a3f024632ccc84d9e49c6880d442bb7db2cee"
+  }
+}

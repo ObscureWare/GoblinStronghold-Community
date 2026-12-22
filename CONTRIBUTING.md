@@ -12,6 +12,10 @@ Do not post credentials, account/payment issues or security exploit details publ
 
 Suggestions and questions belong in Discussions. Bugs in third-party packs normally belong with their author; report suspected engine defects here with the pack version and a minimal example.
 
+## Maintained projects
+
+For code changes, include the source, tests, license, English and Polish content and an entry in the mod changelog. Keep release archives, compiled code, private keys and machine-specific profiles out of Git. Build only reviewed sources on a trusted workstation. Use an isolated worker without credentials to inspect contributions. See the [modding guide](docs/modding/README.md).
+
 ## Catalog contributions
 
 Submit a pull request adding one versioned listing under `catalog/<kind>/<stable-id>/<version>.json`. Follow [the catalog contract](docs/CATALOG.md) and copy an example from `examples/`. Include a working download, checksum, author permission and compatibility evidence. Do not upload game binaries, private source or assets you cannot redistribute.

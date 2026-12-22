@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "locale": "pl",
+  "section": "interface",
+  "subsections": {
+    "animal-kinds": {
+      "crystal-beetles:beetle": "Kryształowy żuk"
+    },
+    "equipment-ids": {
+      "crystal-beetles:nacre-helmet": "Miedziany hełm z perłową inkrustacją"
+    },
+    "production-authoring": {
+      "crystal-beetles:press-nacre": "Sprasuj żuczą masę perłową",
+      "crystal-beetles:inlay-helmet": "Inkrustuj miedziany hełm żuczą masą perłową"
+    },
+    "habitat-inspection": {
+      "crystal-beetles:beetle-nest": "Gniazdo kryształowych żuków",
+      "crystal-beetles:beetle-old-nest": "Opuszczona jedwabna kolebka",
+      "crystal-beetles:beetle-trail": "Jedwabny ślad"
+    },
+    "habitat-inspection-hints": {
+      "crystal-beetles:beetle-old-nest": "Wyschnięty jedwab i pęknięte skorupki jaj.",
+      "crystal-beetles:beetle-trail": "Między kamieniami połyskują cienkie nici."
+    }
+  }
+}

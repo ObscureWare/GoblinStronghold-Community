@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "section": "materials",
+  "subsections": {
+    "names": {
+      "crystal-beetles:shell": "Crystal shell fragment",
+      "crystal-beetles:silk": "Beetle silk",
+      "crystal-beetles:egg": "Crystal beetle egg",
+      "crystal-beetles:nacre": "Beetle nacre"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "crystal-beetles:nacre-helmet",
+      "slot": "Head",
+      "weight": 3,
+      "quality": 70,
+      "armorPercent": 7,
+      "iconId": "core:equipment-copper-helmet",
+      "iconKey": "copper-helmet",
+      "inlayMaterialId": "crystal-beetles:nacre",
+      "wornAppearance": {
+        "height": 13.5,
+        "iconId": "core:equipment-copper-helmet",
+        "layer": 50,
+        "width": 15,
+        "x": -7.5,
+        "y": -13.5
+      },
+      "baseMaterialId": "core:copper-bar",
+      "materialComposition": {
+        "templateId": "core:copper-helmet",
+        "referenceMaterialId": "core:copper-bar",
+        "secondaryMaterialId": "core:hide",
+        "secondaryRoleId": "core:lining"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "format": "goblin-pack",
+  "schemaVersion": 1,
+  "contentSchemaVersion": 1,
+  "id": "habitat-sharing-probe",
+  "title": "Community.Habitat integration test",
+  "version": "0.1.0",
+  "type": "content",
+  "dependencies": [
+    "core"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "format": "goblin-pack",
+  "schemaVersion": 1,
+  "contentSchemaVersion": 1,
+  "id": "crystal-beetles",
+  "title": "Crystal Beetles",
+  "author": "Goblin Stronghold Community",
+  "version": "0.1.0",
+  "type": "content",
+  "dependencies": [
+    "core"
+  ],
+  "readmePath": "README.md"
+}

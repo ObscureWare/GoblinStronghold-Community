@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "locale": "pl",
+  "section": "recipes",
+  "subsections": {
+    "names": {
+      "crystal-beetles:press-nacre": "Sprasuj żuczą masę perłową",
+      "crystal-beetles:inlay-helmet": "Inkrustuj miedziany hełm żuczą masą perłową"
+    }
+  }
+}

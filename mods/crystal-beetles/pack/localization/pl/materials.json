@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "locale": "pl",
+  "section": "materials",
+  "subsections": {
+    "names": {
+      "crystal-beetles:shell": "Fragment kryształowego pancerzyka",
+      "crystal-beetles:silk": "Żuczy jedwab",
+      "crystal-beetles:egg": "Jajo kryształowego żuka",
+      "crystal-beetles:nacre": "Żucza masa perłowa"
+    }
+  }
+}

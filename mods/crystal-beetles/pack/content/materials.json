@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "materials": [
+    {
+      "id": "crystal-beetles:shell",
+      "materialType": "Chitin",
+      "unitWeight": 0.3,
+      "strength": 38,
+      "hardness": 50,
+      "durability": 30,
+      "flexibility": 8,
+      "value": 8,
+      "acquisitionDifficulty": 15,
+      "acquisition": {
+        "minimumSkillLevel": 0,
+        "minimumToolLevel": 0,
+        "requiredTool": "None",
+        "strategy": "Butchering",
+        "workMultiplier": 1
+      },
+      "iconId": "crystal-beetles:shell",
+      "palette": {
+        "edge": "#14213E",
+        "keyColors": [
+          "#124E72",
+          "#27ADBA",
+          "#81F5E0"
+        ]
+      },
+      "resourceKind": "Materials",
+      "selectionOrder": 150,
+      "uses": []
+    },
+    {
+      "id": "crystal-beetles:silk",
+      "materialType": "Silk",
+      "unitWeight": 0.1,
+      "strength": 14,
+      "hardness": 2,
+      "durability": 30,
+      "flexibility": 80,
+      "value": 6,
+      "acquisitionDifficulty": 15,
+      "acquisition": {
+        "minimumSkillLevel": 0,
+        "minimumToolLevel": 0,
+        "requiredTool": "None",
+        "strategy": "Byproduct",
+        "workMultiplier": 1
+      },
+      "iconId": "crystal-beetles:silk",
+      "palette": {
+        "edge": "#14213E",
+        "keyColors": [
+          "#514184",
+          "#AE9CFA",
+          "#F3F4FF"
+        ]
+      },
+      "resourceKind": "Materials",
+      "selectionOrder": 151,
+      "uses": []
+    },
+    {
+      "id": "crystal-beetles:egg",
+      "materialType": "Chitin",
+      "unitWeight": 0.1,
+      "strength": 14,
+      "hardness": 6,
+      "durability": 30,
+      "flexibility": 8,
+      "value": 3,
+      "acquisitionDifficulty": 15,
+      "acquisition": {
+        "minimumSkillLevel": 0,
+        "minimumToolLevel": 0,
+        "requiredTool": "None",
+        "strategy": "Byproduct",
+        "workMultiplier": 1
+      },
+      "iconId": "crystal-beetles:egg",
+      "palette": {
+        "edge": "#14213E",
+        "keyColors": [
+          "#876642",
+          "#E3B972",
+          "#FFF6BA"
+        ]
+      },
+      "resourceKind": "Materials",
+      "selectionOrder": 152,
+      "uses": []
+    },
+    {
+      "id": "crystal-beetles:nacre",
+      "materialType": "Gem",
+      "unitWeight": 0.4,
+      "strength": 14,
+      "hardness": 42,
+      "durability": 30,
+      "flexibility": 8,
+      "value": 28,
+      "acquisitionDifficulty": 15,
+      "acquisition": {
+        "minimumSkillLevel": 0,
+        "minimumToolLevel": 0,
+        "requiredTool": "None",
+        "strategy": "Crafting",
+        "workMultiplier": 1
+      },
+      "iconId": "crystal-beetles:nacre",
+      "palette": {
+        "edge": "#14213E",
+        "keyColors": [
+          "#7B70AC",
+          "#64EAD9",
+          "#FFF6F4"
+        ]
+      },
+      "resourceKind": "Materials",
+      "selectionOrder": 153,
+      "uses": [
+        "Decoration"
+      ],
+      "magic": {
+        "powerPercent": 100,
+        "capacity": 1,
+        "qualityBonus": 6,
+        "armorBonus": 1
+      }
+    }
+  ]
+}

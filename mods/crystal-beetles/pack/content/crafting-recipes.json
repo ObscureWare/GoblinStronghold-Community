@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "crystal-beetles:press-nacre",
+      "level": 1,
+      "baseWorkTicks": 140,
+      "materials": [
+        {
+          "resource": "Materials",
+          "materialId": "crystal-beetles:shell",
+          "quantity": 2
+        },
+        {
+          "resource": "Materials",
+          "materialId": "crystal-beetles:silk",
+          "quantity": 1
+        }
+      ],
+      "operatorRequirements": {
+        "skills": [],
+        "tools": []
+      },
+      "output": {
+        "resource": "Materials",
+        "materialId": "crystal-beetles:nacre",
+        "quantity": 1
+      },
+      "technology": {
+        "id": "core:jewelry",
+        "level": 1
+      },
+      "workshop": "Jeweler",
+      "selection": {
+        "elementId": "crystal-beetles:press-nacre",
+        "mainMaterialId": "crystal-beetles:shell"
+      }
+    },
+    {
+      "id": "crystal-beetles:inlay-helmet",
+      "level": 1,
+      "baseWorkTicks": 210,
+      "materials": [
+        {
+          "resource": "Equipment",
+          "equipmentId": "core:composition-helmet-copper-bar-hide",
+          "quantity": 1
+        },
+        {
+          "resource": "Materials",
+          "materialId": "crystal-beetles:nacre",
+          "quantity": 1
+        }
+      ],
+      "operatorRequirements": {
+        "skills": [],
+        "tools": []
+      },
+      "output": {
+        "resource": "Equipment",
+        "equipmentId": "crystal-beetles:nacre-helmet",
+        "quantity": 1
+      },
+      "technology": {
+        "id": "core:jewelry",
+        "level": 1
+      },
+      "workshop": "Jeweler"
+    }
+  ]
+}
