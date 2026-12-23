@@ -1,3 +1,5 @@
+using GoblinStronghold.ModApi;
+
 namespace Community.Habitat;
 
 public static class Territory
@@ -13,6 +15,7 @@ public static class Territory
         return x <= radius && y <= radius && x + y <= radius + (radius >> 1) ? 1 : 0;
     }
 
+    [NestChamber]
     public static int Sheltered(int exits, int minimum)
     {
         return exits >= minimum && exits <= 3 ? 1 : 0;

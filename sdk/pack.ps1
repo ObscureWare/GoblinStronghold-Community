@@ -5,7 +5,8 @@ param(
     [Parameter(Mandatory)][string]$Output,
     [Parameter(Mandatory)][string[]]$Libraries,
     [string]$Species,
-    [string]$EntryAssembly
+    [string]$EntryAssembly,
+    [string]$BindingsFile
 )
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path -LiteralPath $Source).Path
@@ -25,7 +26,40 @@ foreach ($dll in $Libraries) {
         Sha256 = [Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($bytes))
     }
 }
-if ($EntryAssembly -or $Species) {
+if ($BindingsFile) {
+    $bindings = Get-Content -Raw -LiteralPath $BindingsFile | ConvertFrom-Json -NoEnumerate
+    if ($EntryAssembly -or $Species -or $bindings -isnot [array] -or $bindings.Count -notin 1..16) {
+        throw 'Supply a v2 binding array with 1 to 16 species and no legacy entry point.'
+    }
+    $owners = [Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+    foreach ($binding in $bindings) {
+        if (!$binding.Species.StartsWith("$($pack.id):", [StringComparison]::Ordinal) -or !$owners.Add($binding.Species)) {
+            throw 'Invalid or duplicate species owner.'
+        }
+        $count = 0
+        foreach ($property in $binding.PSObject.Properties) {
+            if ($property.Name -ceq 'Species') {
+                continue
+            }
+            if ($property.Name -cnotin 'Roam','Seed','Breed','Chamber') {
+                throw 'Unknown nesting field.'
+            }
+            $target = $property.Value
+            if ($null -eq $target) {
+                continue
+            }
+            if (!$target.Type -or !$target.Method -or !$entries.ContainsKey("code/$($target.Assembly).dll")) {
+                throw "Missing binding target for $($property.Name)."
+            }
+            $count++
+        }
+        if (!$count) {
+            throw 'A binding needs at least one decision.'
+        }
+    }
+    $catalog.Version = 2
+    $catalog.Bindings = $bindings
+} elseif ($EntryAssembly -or $Species) {
     if (!$entries.ContainsKey("code/$EntryAssembly.dll") -or !$Species.StartsWith("$($pack.id):")) {
         throw 'Invalid NestV1 binding.'
     }

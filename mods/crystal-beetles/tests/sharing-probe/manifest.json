@@ -4,7 +4,7 @@
   "contentSchemaVersion": 1,
   "id": "habitat-sharing-probe",
   "title": "Community.Habitat integration test",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "content",
   "dependencies": [
     "core"

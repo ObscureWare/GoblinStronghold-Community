@@ -2,13 +2,39 @@
 
 Build [Crystal Beetles](../../mods/crystal-beetles/README.md) first. Its source is self-contained in this repository. Read the scripts before running them. The .NET build and developer tests run as your operating system user. The manager audits the packaged DLLs separately.
 
+## Choose functions for a species
+
+Open an editable build in the editor. Select the beetle definition and **Nesting functions**. Check both libraries with Docker. The editor offers one compatible export per field in this example. Apply changes and use **Test mod** for a separate preview profile. Keep the [source bindings](../../mods/crystal-beetles/bindings.json) in sync when changing the archive in the editor.
+
+| Field | C# marker | Implementation | Ordered int arguments |
+| --- | --- | --- | --- |
+| Roam | `[NestRoam]` | Colony.CanReach | dx, dy, dz, radius |
+| Seed | `[NestSeed]` | Colony.SeedClutch | enabled, fertile, female |
+| Breed | `[NestBreed]` | Colony.FoundColony | fertile, mature, first |
+| Chamber | `[NestChamber]` | Territory.Sheltered | exits, minimum |
+
+The SDK supplies four metadata attributes. Each public static method needs the marker for its role. Seed and Breed have the same number of inputs but their markers prevent swapping them. Unmarked helpers such as InOctagon remain callable within verified code. The auditor rejects a private export or a mismatched signature.
+
+```csharp
+using GoblinStronghold.ModApi;
+
+namespace Community.Habitat;
+
+public static class Territory
+{
+    [NestChamber]
+    public static int Sheltered(int exits, int minimum) =>
+        exits >= minimum && exits <= 3 ? 1 : 0;
+}
+```
+
 ## Follow one decision
 
 1. The game proposes a position relative to a nest. The species in `content/animal-species.json` sets the territory radius to six tiles.
-2. The archive's generated `code/manifest.json` binds that species to `CrystalBeetles.Rules`. Its public static class `NestV1` exports four functions. Parameters and results are Int32. Only a result of 1 accepts a proposal.
-3. `Roam(dx, dy, dz, radius)` rejects changes of level and calls `Community.Habitat.Territory.InOctagon`. For radius six the largest absolute offset is six and the sum cannot exceed nine. (6, 3) is allowed, (6, 4) is outside.
-4. `Chamber(exits, minimum)` prefers a sheltered floor tile. This is a preference. Terrain, space, visibility and animal admission remain game decisions.
-5. `Seed(enabled, fertile, female)` and `Breed(fertile, mature, first)` accept only three true flags. The game controls seasons, timing and population limits.
+2. The archive's generated `code/manifest.json` uses version 2 to bind that species to individual exports from both libraries. Parameters and results are Int32. Only a result of 1 accepts a proposal.
+3. `Colony.CanReach(dx, dy, dz, radius)` rejects changes of level and calls `Community.Habitat.Territory.InOctagon`. For radius six the largest absolute offset is six and the sum cannot exceed nine. (6, 3) is allowed, (6, 4) is outside.
+4. `Territory.Sheltered(exits, minimum)` prefers a sheltered floor tile. This is a preference. Terrain, space, visibility and animal admission remain game decisions.
+5. `Colony.SeedClutch(enabled, fertile, female)` and `Colony.FoundColony(fertile, mature, first)` accept only three true flags. The game controls seasons, timing and population limits.
 
 Try changing the territory radius in the species file or adjusting the octagon in a separately named library. Update [the boundary tests](../../mods/crystal-beetles/tests/Program.cs). Give a published change a new version.
 
@@ -32,8 +58,8 @@ Build with `-WithSharingProbe`. Set `$manager` to the path of the CLI bundled wi
 
 ```powershell
 $mods = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString('N'))
-& $manager install-local $mods ./artifacts/mods/crystal-beetles-0.1.0.gobmod
-& $manager install-local $mods ./artifacts/tests/habitat-sharing-probe-0.1.0.gobmod
+& $manager install-local $mods ./artifacts/mods/crystal-beetles-0.2.0.gobmod
+& $manager install-local $mods ./artifacts/tests/habitat-sharing-probe-0.2.0.gobmod
 & $manager verify $mods
 & $manager remove $mods habitat-sharing-probe
 & $manager verify $mods

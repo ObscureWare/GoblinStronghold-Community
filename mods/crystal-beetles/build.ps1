@@ -18,7 +18,7 @@ $bin = Join-Path $PSScriptRoot 'src/bin/Release/net10.0'
 $shared = Join-Path $bin 'Community.Habitat.dll'
 $entry = Join-Path $bin 'CrystalBeetles.Rules.dll'
 $builder = Join-Path $root 'sdk/pack.ps1'
-& $builder -Source (Join-Path $PSScriptRoot 'pack') -Output $output -Libraries @($entry,$shared) -Species 'crystal-beetles:beetle' -EntryAssembly 'CrystalBeetles.Rules'
+& $builder -Source (Join-Path $PSScriptRoot 'pack') -Output $output -Libraries @($entry,$shared) -BindingsFile (Join-Path $PSScriptRoot 'bindings.json')
 if ($WithSharingProbe) {
     & $builder -Source (Join-Path $PSScriptRoot 'tests/sharing-probe') -Output (Join-Path $root 'artifacts/tests') -Libraries @($shared)
 }

@@ -2,8 +2,8 @@
 
 Public visibility is not a blanket redistribution license.
 
-Crystal Beetles 0.1.0 uses [MIT for code and data, CC BY 4.0 for original art and player text](mods/crystal-beetles/pack/LICENSE.txt).
-[Community.Habitat](libraries/Community.Habitat/LICENSE.txt), the NestV1 starter script and the [packaging SDK](sdk/LICENSE.txt) use MIT.
+Crystal Beetles 0.2.0 uses [MIT for code and data, CC BY 4.0 for original art and player text](mods/crystal-beetles/pack/LICENSE.txt).
+[Community.Habitat](libraries/Community.Habitat/LICENSE.txt), the nesting starter script and the [packaging and attribute SDK](sdk/LICENSE.txt) use MIT.
 The [modding guide](docs/modding/README.md) is CC BY 4.0.
 These grants apply to the listed contributions only. Referenced core game content is supplied by the game.
 

@@ -1,4 +1,4 @@
-Crystal Beetles 0.1.0
+Crystal Beetles 0.2.0
 Original artwork, translations and player guide © 2026 Goblin Stronghold Community contributors.
 Licensed under Creative Commons Attribution 4.0 International.
 https://creativecommons.org/licenses/by/4.0/

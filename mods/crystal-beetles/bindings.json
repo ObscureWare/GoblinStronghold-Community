@@ -1,0 +1,9 @@
+[
+  {
+    "Species": "crystal-beetles:beetle",
+    "Roam": { "Assembly": "CrystalBeetles.Rules", "Type": "CrystalBeetles.Rules.Colony", "Method": "CanReach" },
+    "Seed": { "Assembly": "CrystalBeetles.Rules", "Type": "CrystalBeetles.Rules.Colony", "Method": "SeedClutch" },
+    "Breed": { "Assembly": "CrystalBeetles.Rules", "Type": "CrystalBeetles.Rules.Colony", "Method": "FoundColony" },
+    "Chamber": { "Assembly": "Community.Habitat", "Type": "Community.Habitat.Territory", "Method": "Sheltered" }
+  }
+]

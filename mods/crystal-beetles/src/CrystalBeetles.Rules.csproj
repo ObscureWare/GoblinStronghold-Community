@@ -1,13 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <Version>0.1.0</Version>
+    <Version>0.2.0</Version>
     <Optimize>true</Optimize>
     <DebugType>none</DebugType>
     <Deterministic>true</Deterministic>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
   <ItemGroup>
+    <ProjectReference Include="../../../sdk/GoblinStronghold.ModApi/GoblinStronghold.ModApi.csproj" Private="false" />
     <ProjectReference Include="../../../libraries/Community.Habitat/Community.Habitat.csproj" />
   </ItemGroup>
 </Project>

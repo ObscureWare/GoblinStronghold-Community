@@ -5,7 +5,7 @@
   "id": "crystal-beetles",
   "title": "Crystal Beetles",
   "author": "Goblin Stronghold Community",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "content",
   "dependencies": [
     "core"

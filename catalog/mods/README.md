@@ -1,6 +1,7 @@
 # Mods
 
-- [Crystal Beetles 0.1.0](https://github.com/ObscureWare/GoblinStronghold-Community/releases/tag/crystal-beetles-v0.1.0) · [listing](crystal-beetles/0.1.0.json) · [source and build instructions](../../mods/crystal-beetles/README.md)
+- [Crystal Beetles 0.2.0](https://github.com/ObscureWare/GoblinStronghold-Community/releases/tag/crystal-beetles-v0.2.0) · [listing](crystal-beetles/0.2.0.json) · [source and build instructions](../../mods/crystal-beetles/README.md)
+- [Crystal Beetles 0.1.0](https://github.com/ObscureWare/GoblinStronghold-Community/releases/tag/crystal-beetles-v0.1.0) · [listing](crystal-beetles/0.1.0.json) · [original source](https://github.com/ObscureWare/GoblinStronghold-Community/tree/crystal-beetles-v0.1.0/mods/crystal-beetles)
 
 Add `<stable-id>/<version>.json` following [the catalog contract](../../docs/CATALOG.md) and [mod example](../../examples/mod-entry.json).
 
